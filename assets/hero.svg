@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="342" viewBox="0 0 900 342" fill="none" role="img" aria-label="Pham Quang Huy — Data Analyst · Power BI Developer">
+<title>Pham Quang Huy — Data Analyst · Power BI Developer</title>
+<style>.m{font-family:'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace}.s{font-family:'Segoe UI',-apple-system,Inter,Helvetica,Arial,sans-serif}.pulse{animation:pu 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pu{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.6)}}.in{opacity:0;animation:in .7s ease-out forwards}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.draw{stroke-dasharray:600;stroke-dashoffset:600;animation:dr 3.5s ease-out infinite}@keyframes dr{0%{stroke-dashoffset:600}55%,100%{stroke-dashoffset:0}}.grow{transform-box:fill-box;transform-origin:bottom;animation:gr 3.5s ease-out infinite}@keyframes gr{0%{transform:scaleY(.05)}45%,100%{transform:scaleY(1)}}.spin{transform-box:fill-box;transform-origin:center;animation:sp 9s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}</style>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#334155" opacity=".4"/></pattern><radialGradient id="ga" cx=".9" cy=".05" r=".7"><stop offset="0" stop-color="#F2C811" stop-opacity=".13"/><stop offset="1" stop-color="#F2C811" stop-opacity="0"/></radialGradient><radialGradient id="gb" cx=".05" cy="1" r=".7"><stop offset="0" stop-color="#38BDF8" stop-opacity=".12"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient><clipPath id="cl"><rect width="900" height="342" rx="14"/></clipPath></defs>
+<g clip-path="url(#cl)"><rect width="900" height="342" fill="#0B1020"/><rect width="900" height="342" fill="url(#dots)"/><rect width="900" height="342" fill="url(#ga)"><animate attributeName="opacity" values="1;.45;1" dur="7s" repeatCount="indefinite"/></rect><rect width="900" height="342" fill="url(#gb)"><animate attributeName="opacity" values=".5;1;.5" dur="9s" repeatCount="indefinite"/></rect></g>
+<rect x=".5" y=".5" width="899" height="341" rx="13.5" stroke="#1E2A44"/>
+<circle cx="22" cy="20" r="5" fill="#FF5F57"/><circle cx="39" cy="20" r="5" fill="#FEBC2E"/><circle cx="56" cy="20" r="5" fill="#28C840"/><text class="m" x="450" y="24" text-anchor="middle" font-size="11" fill="#64748B">quanghuy@powerbi-desktop: ~/data-portfolio</text><line x1="0" y1="40" x2="900" y2="40" stroke="#1E2A44"/>
+<circle cx="298" cy="91" r="1.6" fill="#38BDF8" opacity=".55"><animate attributeName="cy" values="91;73;91" dur="9.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="9.9s" repeatCount="indefinite"/></circle>
+<circle cx="101" cy="207" r="0.8" fill="#A78BFA" opacity=".55"><animate attributeName="cy" values="207;189;207" dur="11.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="11.5s" repeatCount="indefinite"/></circle>
+<circle cx="393" cy="69" r="0.9" fill="#38BDF8" opacity=".55"><animate attributeName="cy" values="69;51;69" dur="6.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6.5s" repeatCount="indefinite"/></circle>
+<circle cx="506" cy="306" r="1.4" fill="#38BDF8" opacity=".55"><animate attributeName="cy" values="306;288;306" dur="9.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="9.8s" repeatCount="indefinite"/></circle>
+<circle cx="361" cy="314" r="1.1" fill="#A78BFA" opacity=".55"><animate attributeName="cy" values="314;296;314" dur="6.3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6.3s" repeatCount="indefinite"/></circle>
+<circle cx="144" cy="82" r="0.9" fill="#A78BFA" opacity=".55"><animate attributeName="cy" values="82;64;82" dur="7.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7.9s" repeatCount="indefinite"/></circle>
+<circle cx="511" cy="101" r="1.4" fill="#38BDF8" opacity=".55"><animate attributeName="cy" values="101;83;101" dur="6.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6.6s" repeatCount="indefinite"/></circle>
+<circle cx="552" cy="184" r="1.3" fill="#F2C811" opacity=".55"><animate attributeName="cy" values="184;166;184" dur="9.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="9.2s" repeatCount="indefinite"/></circle>
+<circle cx="814" cy="148" r="1.5" fill="#A78BFA" opacity=".55"><animate attributeName="cy" values="148;130;148" dur="7.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7.5s" repeatCount="indefinite"/></circle>
+<circle cx="230" cy="205" r="1.5" fill="#F2C811" opacity=".55"><animate attributeName="cy" values="205;187;205" dur="9.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="9.2s" repeatCount="indefinite"/></circle>
+<circle cx="268" cy="315" r="1.0" fill="#38BDF8" opacity=".55"><animate attributeName="cy" values="315;297;315" dur="6.7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6.7s" repeatCount="indefinite"/></circle>
+<circle cx="314" cy="302" r="1.6" fill="#38BDF8" opacity=".55"><animate attributeName="cy" values="302;284;302" dur="8.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="8.5s" repeatCount="indefinite"/></circle>
+<circle cx="513" cy="286" r="1.4" fill="#F2C811" opacity=".55"><animate attributeName="cy" values="286;268;286" dur="7.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="7.9s" repeatCount="indefinite"/></circle>
+<circle cx="519" cy="173" r="1.3" fill="#F2C811" opacity=".55"><animate attributeName="cy" values="173;155;173" dur="11.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="11.0s" repeatCount="indefinite"/></circle>
+<circle cx="591" cy="66" r="1.1" fill="#38BDF8" opacity=".55"><animate attributeName="cy" values="66;48;66" dur="10.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="10.2s" repeatCount="indefinite"/></circle>
+<circle cx="352" cy="231" r="1.2" fill="#38BDF8" opacity=".55"><animate attributeName="cy" values="231;213;231" dur="6.1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".15;.7;.15" dur="6.1s" repeatCount="indefinite"/></circle>
+<defs><linearGradient id="ng" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#FDE68A"/><stop offset="1" stop-color="#F2C811"/></linearGradient></defs>
+<g class="in"><text class="m" x="40" y="84" font-size="13"><tspan fill="#34D399">❯</tspan><tspan fill="#E2E8F0" dx="8">EVALUATE</tspan><tspan fill="#94A3B8" dx="8">ROW("me", 1)</tspan></text>
+<text class="s" x="38" y="142" font-size="52" font-weight="800" letter-spacing="-1.2" fill="url(#ng)">Pham Quang Huy</text>
+<text class="m" x="40" y="186" font-size="16" font-weight="600" fill="#64748B">&gt;</text>
+<clipPath id="t0"><rect x="58" y="168" width="0" height="26"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.090;0.210;0.235;1" values="0;318;318;0;0"/></rect></clipPath>
+<text clip-path="url(#t0)" class="m" x="60" y="186" font-size="16" font-weight="600" fill="#F2C811">Data Analyst · Power BI Developer</text>
+<clipPath id="t1"><rect x="58" y="168" width="0" height="26"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.250;0.340;0.460;0.485;1" values="0;0;309;309;0;0"/></rect></clipPath>
+<text clip-path="url(#t1)" class="m" x="60" y="186" font-size="16" font-weight="600" fill="#38BDF8">DAX · Power Query · SQL · Python</text>
+<clipPath id="t2"><rect x="58" y="168" width="0" height="26"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.500;0.590;0.710;0.735;1" values="0;0;299;299;0;0"/></rect></clipPath>
+<text clip-path="url(#t2)" class="m" x="60" y="186" font-size="16" font-weight="600" fill="#A78BFA">Turning raw data into decisions</text>
+<clipPath id="t3"><rect x="58" y="168" width="0" height="26"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" keyTimes="0;0.750;0.840;0.960;0.985;1" values="0;0;347;347;0;0"/></rect></clipPath>
+<text clip-path="url(#t3)" class="m" x="60" y="186" font-size="16" font-weight="600" fill="#34D399">RFM · Pareto · Cohort · Storytelling</text>
+<text class="s" x="40" y="224" font-size="14" fill="#94A3B8">I build Power BI reports that start from the business question —</text>
+<text class="s" x="40" y="245" font-size="14" fill="#94A3B8">clean models, readable DAX and insights people can act on.</text>
+<rect x="40" y="268" width="175" height="24" rx="12" fill="#34D399" fill-opacity=".14" stroke="#34D399" stroke-opacity=".5"/><circle cx="53" cy="280" r="3.5" fill="#34D399" class="pulse"/><text class="m" x="63" y="284" font-size="11" fill="#34D399">Open to opportunities</text>
+<rect x="222.9" y="268" width="70" height="24" rx="12" fill="#111A2E" stroke="#1E2A44" /><text class="m" x="234" y="284" font-size="11" fill="#FB923C">Vietnam</text>
+<rect x="301.20000000000005" y="268" width="119" height="24" rx="12" fill="#111A2E" stroke="#1E2A44" /><text class="m" x="312" y="284" font-size="11" fill="#F472B6">Life Insurance</text>
+<rect x="427.80000000000007" y="268" width="91" height="24" rx="12" fill="#111A2E" stroke="#1E2A44" /><text class="m" x="439" y="284" font-size="11" fill="#38BDF8">E-commerce</text>
+</g>
+<g class="in" style="animation-delay:.3s"><rect x="560" y="62" width="310" height="240" rx="10" fill="#111A2E" stroke="#1E2A44"/>
+<rect x="560" y="62" width="310" height="26" rx="10" fill="#0E1628"/><rect x="570" y="71" width="8" height="8" rx="1.5" fill="#F2C811"/><text class="m" x="584" y="79" font-size="10" fill="#94A3B8">Customer_Segmentation.pbix</text>
+<rect x="572" y="98" width="90" height="46" rx="6" fill="#0E1628" stroke="#1E2A44"/><text class="m" x="581" y="114" font-size="9" fill="#64748B">Sales</text><text class="s" x="581" y="135" font-size="17" font-weight="700" fill="#F2C811">$6.5M</text>
+<rect x="670" y="98" width="90" height="46" rx="6" fill="#0E1628" stroke="#1E2A44"/><text class="m" x="679" y="114" font-size="9" fill="#64748B">Customers</text><text class="s" x="679" y="135" font-size="17" font-weight="700" fill="#38BDF8">17.4K</text>
+<rect x="768" y="98" width="90" height="46" rx="6" fill="#0E1628" stroke="#1E2A44"/><text class="m" x="777" y="114" font-size="9" fill="#64748B">Segments</text><text class="s" x="777" y="135" font-size="17" font-weight="700" fill="#A78BFA">11</text>
+<text class="m" x="574" y="164" font-size="9" fill="#64748B">PARETO · SALES BY SEGMENT</text>
+<rect class="grow" style="animation-delay:0.00s" x="576" y="181" width="15" height="103" rx="2" fill="#F2C811"/>
+<rect class="grow" style="animation-delay:0.08s" x="598" y="235" width="15" height="49" rx="2" fill="#F2C811"/>
+<rect class="grow" style="animation-delay:0.16s" x="620" y="267" width="15" height="17" rx="2" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.24s" x="642" y="275" width="15" height="9" rx="2" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.32s" x="664" y="276" width="15" height="8" rx="2" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.40s" x="686" y="276" width="15" height="8" rx="2" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.48s" x="708" y="277" width="15" height="7" rx="2" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.56s" x="730" y="278" width="15" height="6" rx="2" fill="#334155"/>
+<polyline class="draw" points="584,222 606,194 628,186 650,183 672,180 694,178 716,175 738,174" stroke="#38BDF8" stroke-width="2" fill="none"/>
+<line x1="572" y1="196" x2="752" y2="196" stroke="#F472B6" stroke-dasharray="3 3" opacity=".7"/><text class="m" x="726" y="192" font-size="8" fill="#F472B6">80%</text>
+<g class="spin">
+<circle cx="818" cy="232" r="30" stroke="#F2C811" stroke-width="11" fill="none" stroke-dasharray="64.0 188.5" stroke-dashoffset="0.0"/>
+<circle cx="818" cy="232" r="30" stroke="#38BDF8" stroke-width="11" fill="none" stroke-dasharray="30.0 188.5" stroke-dashoffset="-66.0"/>
+<circle cx="818" cy="232" r="30" stroke="#A78BFA" stroke-width="11" fill="none" stroke-dasharray="30.0 188.5" stroke-dashoffset="-98.0"/>
+<circle cx="818" cy="232" r="30" stroke="#334155" stroke-width="11" fill="none" stroke-dasharray="56.4 188.5" stroke-dashoffset="-130.1"/>
+</g>
+<text class="m" x="818" y="236" text-anchor="middle" font-size="10" fill="#E2E8F0">RFM</text>
+<circle cx="576" cy="302" r="0"/></g>
+<g class="m" font-size="10"><circle cx="564" cy="316" r="3.5" fill="#34D399" class="pulse"/><text x="574" y="320" fill="#64748B">refresh</text><text x="624" y="320" fill="#34D399">OK</text><text x="644" y="320" fill="#64748B">· model valid · 0 errors</text></g>
+</svg>
