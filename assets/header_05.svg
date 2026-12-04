@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" fill="none" role="img" aria-label="05 · Activity"><title>05 · Activity</title>
+<style>.m{font-family:'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace}.s{font-family:'Segoe UI',-apple-system,Inter,Helvetica,Arial,sans-serif}</style>
+<defs><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#F2C811"/><stop offset=".5" stop-color="#38BDF8"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient></defs>
+<text class="m" x="4" y="38" font-size="15" font-weight="700" fill="#F2C811">05</text>
+<text class="s" x="40" y="39" font-size="24" font-weight="800" fill="#E2E8F0">Activity</text>
+<text class="m" x="180" y="38" font-size="12" fill="#64748B">github stats</text>
+<line x1="4" y1="54" x2="896" y2="54" stroke="#1E2A44"/>
+<rect x="4" y="53" width="160" height="2" fill="url(#hl)"><animate attributeName="x" values="4;736;4" dur="8s" repeatCount="indefinite"/></rect>
+</svg>
