@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" fill="none" role="img" aria-label="Data stack. Visualise: Power BI, DAX, Power Query, Looker Studio, Excel. Query and model: SQL, star schema, data mapping, data dictionary. Analyse: Python, pandas, RFM, Pareto, cohort. Collaborate: requirements, documentation, Git.">
+<title>Data stack. Visualise: Power BI, DAX, Power Query, Looker Studio, Excel. Query and model: SQL, star schema, data mapping, data dictionary. Analyse: Python, pandas, RFM, Pareto, cohort. Collaborate: requirements, documentation, Git.</title>
+<style>.m{font-family:'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace}.in{opacity:0;animation:in .7s ease-out forwards}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}</style>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#334155" opacity=".4"/></pattern><radialGradient id="ga" cx=".9" cy=".05" r=".7"><stop offset="0" stop-color="#F2C811" stop-opacity=".13"/><stop offset="1" stop-color="#F2C811" stop-opacity="0"/></radialGradient><radialGradient id="gb" cx=".05" cy="1" r=".7"><stop offset="0" stop-color="#38BDF8" stop-opacity=".12"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient><clipPath id="cl"><rect width="900" height="236" rx="14"/></clipPath></defs>
+<g clip-path="url(#cl)"><rect width="900" height="236" fill="#0B1020"/><rect width="900" height="236" fill="url(#dots)"/><rect width="900" height="236" fill="url(#ga)"><animate attributeName="opacity" values="1;.45;1" dur="7s" repeatCount="indefinite"/></rect><rect width="900" height="236" fill="url(#gb)"><animate attributeName="opacity" values=".5;1;.5" dur="9s" repeatCount="indefinite"/></rect></g>
+<rect x=".5" y=".5" width="899" height="235" rx="13.5" stroke="#1E2A44"/>
+<circle cx="22" cy="20" r="5" fill="#FF5F57"/><circle cx="39" cy="20" r="5" fill="#FEBC2E"/><circle cx="56" cy="20" r="5" fill="#28C840"/><text class="m" x="450" y="24" text-anchor="middle" font-size="11" fill="#64748B">stack.json</text><line x1="0" y1="40" x2="900" y2="40" stroke="#1E2A44"/>
+<defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g class="in" style="animation-delay:0.0s"><text class="m" x="24" y="82" font-size="10.5" letter-spacing="1" fill="#F2C811">VISUALISE</text>
+<rect x="170" y="66" width="85" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="183" cy="78" r="3" fill="#F2C811"/><text class="m" x="192" y="82" font-size="11" fill="#E2E8F0">Power BI</text>
+<rect x="263" y="66" width="51" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="276" cy="78" r="3" fill="#F2C811"/><text class="m" x="285" y="82" font-size="11" fill="#E2E8F0">DAX</text>
+<rect x="322" y="66" width="134" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="335" cy="78" r="3" fill="#F2C811"/><text class="m" x="344" y="82" font-size="11" fill="#E2E8F0">Power Query (M)</text>
+<rect x="463" y="66" width="140" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="476" cy="78" r="3" fill="#F2C811"/><text class="m" x="485" y="82" font-size="11" fill="#E2E8F0">Field Parameters</text>
+<rect x="612" y="66" width="120" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="625" cy="78" r="3" fill="#F2C811"/><text class="m" x="634" y="82" font-size="11" fill="#E2E8F0">Looker Studio</text>
+<rect x="740" y="66" width="64" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="752" cy="78" r="3" fill="#F2C811"/><text class="m" x="762" y="82" font-size="11" fill="#E2E8F0">Excel</text>
+</g>
+<g class="in" style="animation-delay:0.2s"><text class="m" x="24" y="122" font-size="10.5" letter-spacing="1" fill="#38BDF8">QUERY &amp; MODEL</text>
+<rect x="170" y="106" width="51" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="183" cy="118" r="3" fill="#38BDF8"/><text class="m" x="192" y="122" font-size="11" fill="#E2E8F0">SQL</text>
+<rect x="229" y="106" width="106" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="242" cy="118" r="3" fill="#38BDF8"/><text class="m" x="251" y="122" font-size="11" fill="#E2E8F0">Star Schema</text>
+<rect x="343" y="106" width="113" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="356" cy="118" r="3" fill="#38BDF8"/><text class="m" x="365" y="122" font-size="11" fill="#E2E8F0">Data Mapping</text>
+<rect x="463" y="106" width="134" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="476" cy="118" r="3" fill="#38BDF8"/><text class="m" x="485" y="122" font-size="11" fill="#E2E8F0">Data Dictionary</text>
+<rect x="605" y="106" width="113" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="618" cy="118" r="3" fill="#38BDF8"/><text class="m" x="627" y="122" font-size="11" fill="#E2E8F0">Data Quality</text>
+</g>
+<g class="in" style="animation-delay:0.4s"><text class="m" x="24" y="162" font-size="10.5" letter-spacing="1" fill="#A78BFA">ANALYSE</text>
+<rect x="170" y="146" width="71" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="183" cy="158" r="3" fill="#A78BFA"/><text class="m" x="192" y="162" font-size="11" fill="#E2E8F0">Python</text>
+<rect x="249" y="146" width="71" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="262" cy="158" r="3" fill="#A78BFA"/><text class="m" x="271" y="162" font-size="11" fill="#E2E8F0">pandas</text>
+<rect x="329" y="146" width="51" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="342" cy="158" r="3" fill="#A78BFA"/><text class="m" x="351" y="162" font-size="11" fill="#E2E8F0">RFM</text>
+<rect x="388" y="146" width="71" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="400" cy="158" r="3" fill="#A78BFA"/><text class="m" x="410" y="162" font-size="11" fill="#E2E8F0">Pareto</text>
+<rect x="467" y="146" width="71" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="480" cy="158" r="3" fill="#A78BFA"/><text class="m" x="489" y="162" font-size="11" fill="#E2E8F0">Cohort</text>
+<rect x="546" y="146" width="113" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="559" cy="158" r="3" fill="#A78BFA"/><text class="m" x="568" y="162" font-size="11" fill="#E2E8F0">Segmentation</text>
+</g>
+<g class="in" style="animation-delay:0.6s"><text class="m" x="24" y="202" font-size="10.5" letter-spacing="1" fill="#34D399">COLLABORATE</text>
+<rect x="170" y="186" width="175" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="183" cy="198" r="3" fill="#34D399"/><text class="m" x="192" y="202" font-size="11" fill="#E2E8F0">Requirement Gathering</text>
+<rect x="353" y="186" width="147" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="366" cy="198" r="3" fill="#34D399"/><text class="m" x="375" y="202" font-size="11" fill="#E2E8F0">Stakeholder Logic</text>
+<rect x="508" y="186" width="120" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="521" cy="198" r="3" fill="#34D399"/><text class="m" x="530" y="202" font-size="11" fill="#E2E8F0">Documentation</text>
+<rect x="636" y="186" width="113" height="24" rx="12" fill="#111A2E" stroke="#1E2A44"/><circle cx="649" cy="198" r="3" fill="#34D399"/><text class="m" x="658" y="202" font-size="11" fill="#E2E8F0">Git / GitHub</text>
+</g>
+<rect x="0" y="42" width="120" height="194" fill="url(#sw)" opacity=".5"><animate attributeName="x" values="-140;900" dur="6s" repeatCount="indefinite"/></rect>
+</svg>

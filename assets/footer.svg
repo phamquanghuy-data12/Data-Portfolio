@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" fill="none" role="img" aria-label="Thanks for stopping by"><title>Thanks for stopping by — let's turn data into decisions.</title>
+<style>.m{font-family:'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace}.s{font-family:'Segoe UI',-apple-system,Inter,Helvetica,Arial,sans-serif}.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}</style>
+<defs><clipPath id="fc"><rect width="900" height="130" rx="14"/></clipPath></defs>
+<g clip-path="url(#fc)"><rect width="900" height="130" fill="#0B1020"/>
+<path d="M0,100 Q112,84 225,100 T450,100 T675,100 T900,100 T1125,100 T1350,100" stroke="#38BDF8" stroke-width="2" opacity=".7"><animateTransform attributeName="transform" type="translate" values="0 0;-450 0" dur="8s" repeatCount="indefinite"/></path>
+<path d="M-100,104 Q12,124 125,104 T350,104 T575,104 T800,104 T1025,104 T1250,104 T1475,104" stroke="#A78BFA" stroke-width="2" opacity=".6"><animateTransform attributeName="transform" type="translate" values="-450 0;0 0" dur="11s" repeatCount="indefinite"/></path>
+<path d="M-50,96 Q62,88 175,96 T400,96 T625,96 T850,96 T1075,96 T1300,96" stroke="#F2C811" stroke-width="2" opacity=".8"><animateTransform attributeName="transform" type="translate" values="0 0;-450 0" dur="6s" repeatCount="indefinite"/></path>
+</g>
+<rect x=".5" y=".5" width="899" height="129" rx="13.5" stroke="#1E2A44"/>
+<text class="s" x="450" y="48" text-anchor="middle" font-size="20" font-weight="800" fill="#E2E8F0">Thanks for stopping by</text>
+<text class="m" x="450" y="72" text-anchor="middle" font-size="12" fill="#94A3B8">let's turn data into decisions <tspan fill="#F2C811" class="blink">▍</tspan></text>
+</svg>

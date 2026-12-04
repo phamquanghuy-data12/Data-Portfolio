@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" fill="none" role="img" aria-label="Coming soon: cohort retention, sales performance and SQL case studies">
+<title>Coming soon: cohort retention, sales performance and SQL case studies</title>
+<style>.m{font-family:'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace}.s{font-family:'Segoe UI',-apple-system,Inter,Helvetica,Arial,sans-serif}.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}</style>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#334155" opacity=".4"/></pattern><radialGradient id="ga" cx=".9" cy=".05" r=".7"><stop offset="0" stop-color="#F2C811" stop-opacity=".13"/><stop offset="1" stop-color="#F2C811" stop-opacity="0"/></radialGradient><radialGradient id="gb" cx=".05" cy="1" r=".7"><stop offset="0" stop-color="#38BDF8" stop-opacity=".12"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient><clipPath id="cl"><rect width="440" height="250" rx="14"/></clipPath></defs>
+<g clip-path="url(#cl)"><rect width="440" height="250" fill="#0B1020"/><rect width="440" height="250" fill="url(#dots)"/><rect width="440" height="250" fill="url(#ga)"><animate attributeName="opacity" values="1;.45;1" dur="7s" repeatCount="indefinite"/></rect><rect width="440" height="250" fill="url(#gb)"><animate attributeName="opacity" values=".5;1;.5" dur="9s" repeatCount="indefinite"/></rect></g>
+<rect x=".5" y=".5" width="439" height="249" rx="13.5" stroke="#1E2A44"/>
+<circle cx="22" cy="20" r="5" fill="#FF5F57"/><circle cx="39" cy="20" r="5" fill="#FEBC2E"/><circle cx="56" cy="20" r="5" fill="#28C840"/><text class="m" x="220" y="24" text-anchor="middle" font-size="11" fill="#64748B">next_project.pbix</text><line x1="0" y1="40" x2="440" y2="40" stroke="#1E2A44"/>
+<text class="m" x="20" y="64" font-size="10" letter-spacing="1" fill="#64748B">NEXT PROJECT</text>
+<text class="s" x="20" y="96" font-size="21" font-weight="800" fill="#E2E8F0">Coming soon</text>
+<text class="s" x="20" y="118" font-size="13" fill="#94A3B8">Cohort retention · Sales performance · SQL case studies</text>
+<text class="m" x="20" y="158" font-size="11" fill="#64748B">Loading rows…</text>
+<rect x="20" y="168" width="400" height="8" rx="4" fill="#111A2E" stroke="#1E2A44"/>
+<rect x="20" y="168" width="0" height="8" rx="4" fill="#F2C811"><animate attributeName="width" values="0;400;400" keyTimes="0;.8;1" dur="4s" repeatCount="indefinite"/></rect>
+<text class="m" x="20" y="214" font-size="11" fill="#64748B"><tspan fill="#34D399">❯</tspan> git commit -m "next project"<tspan class="blink" fill="#F2C811"> ▍</tspan></text>
+</svg>

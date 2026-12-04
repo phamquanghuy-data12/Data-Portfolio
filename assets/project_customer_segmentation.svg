@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="250" viewBox="0 0 440 250" fill="none" role="img" aria-label="Customer Segmentation: RFM × Pareto on 17K e-commerce customers">
+<title>Customer Segmentation: RFM × Pareto on 17K e-commerce customers</title>
+<style>.m{font-family:'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace}.s{font-family:'Segoe UI',-apple-system,Inter,Helvetica,Arial,sans-serif}.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}.draw{stroke-dasharray:600;stroke-dashoffset:600;animation:dr 3.5s ease-out infinite}@keyframes dr{0%{stroke-dashoffset:600}55%,100%{stroke-dashoffset:0}}.grow{transform-box:fill-box;transform-origin:bottom;animation:gr 3.5s ease-out infinite}@keyframes gr{0%{transform:scaleY(.05)}45%,100%{transform:scaleY(1)}}</style>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#334155" opacity=".4"/></pattern><radialGradient id="ga" cx=".9" cy=".05" r=".7"><stop offset="0" stop-color="#F2C811" stop-opacity=".13"/><stop offset="1" stop-color="#F2C811" stop-opacity="0"/></radialGradient><radialGradient id="gb" cx=".05" cy="1" r=".7"><stop offset="0" stop-color="#38BDF8" stop-opacity=".12"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient><clipPath id="cl"><rect width="440" height="250" rx="14"/></clipPath></defs>
+<g clip-path="url(#cl)"><rect width="440" height="250" fill="#0B1020"/><rect width="440" height="250" fill="url(#dots)"/><rect width="440" height="250" fill="url(#ga)"><animate attributeName="opacity" values="1;.45;1" dur="7s" repeatCount="indefinite"/></rect><rect width="440" height="250" fill="url(#gb)"><animate attributeName="opacity" values=".5;1;.5" dur="9s" repeatCount="indefinite"/></rect></g>
+<rect x=".5" y=".5" width="439" height="249" rx="13.5" stroke="#1E2A44"/>
+<circle cx="22" cy="20" r="5" fill="#FF5F57"/><circle cx="39" cy="20" r="5" fill="#FEBC2E"/><circle cx="56" cy="20" r="5" fill="#28C840"/><text class="m" x="220" y="24" text-anchor="middle" font-size="11" fill="#64748B">customer_segmentation.pbix</text><line x1="0" y1="40" x2="440" y2="40" stroke="#1E2A44"/>
+<text class="m" x="20" y="64" font-size="10" letter-spacing="1" fill="#F2C811">POWER BI · CUSTOMER ANALYTICS</text>
+<text class="s" x="20" y="92" font-size="21" font-weight="800" fill="#E2E8F0">Customer Segmentation</text>
+<text class="s" x="20" y="113" font-size="13" fill="#94A3B8">RFM × Pareto on 17K e-commerce customers</text>
+<rect x="20" y="128" width="86" height="50" rx="7" fill="#111A2E" stroke="#1E2A44"/><text class="s" x="29" y="152" font-size="16" font-weight="800" fill="#F2C811">80%</text><text class="m" x="29" y="168" font-size="8.5" fill="#64748B">sales from 2 seg.</text>
+<rect x="114" y="128" width="86" height="50" rx="7" fill="#111A2E" stroke="#1E2A44"/><text class="s" x="123" y="152" font-size="16" font-weight="800" fill="#F472B6">$1.6M</text><text class="m" x="123" y="168" font-size="8.5" fill="#64748B">revenue at risk</text>
+<rect x="208" y="128" width="86" height="50" rx="7" fill="#111A2E" stroke="#1E2A44"/><text class="s" x="217" y="152" font-size="16" font-weight="800" fill="#38BDF8">11</text><text class="m" x="217" y="168" font-size="8.5" fill="#64748B">RFM segments</text>
+<rect class="grow" style="animation-delay:0.00s" x="314" y="112" width="10" height="66" rx="1.5" fill="#F2C811"/>
+<rect class="grow" style="animation-delay:0.07s" x="328" y="146" width="10" height="32" rx="1.5" fill="#F2C811"/>
+<rect class="grow" style="animation-delay:0.14s" x="342" y="167" width="10" height="11" rx="1.5" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.21s" x="356" y="172" width="10" height="6" rx="1.5" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.28s" x="370" y="173" width="10" height="5" rx="1.5" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.35s" x="384" y="173" width="10" height="5" rx="1.5" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.42s" x="398" y="173" width="10" height="5" rx="1.5" fill="#334155"/>
+<rect class="grow" style="animation-delay:0.49s" x="412" y="174" width="10" height="4" rx="1.5" fill="#334155"/>
+<polyline class="draw" points="319,138 333,120 347,115 361,113 375,111 389,110 403,109 417,108" stroke="#38BDF8" stroke-width="1.8" fill="none"/>
+<rect x="20" y="200" width="77" height="24" rx="12" fill="#111A2E" stroke="#1E2A44" /><text class="m" x="31" y="216" font-size="11" fill="#F2C811">Power BI</text>
+<rect x="103.2" y="200" width="43" height="24" rx="12" fill="#111A2E" stroke="#1E2A44" /><text class="m" x="114" y="216" font-size="11" fill="#38BDF8">DAX</text>
+<rect x="151.9" y="200" width="63" height="24" rx="12" fill="#111A2E" stroke="#1E2A44" /><text class="m" x="163" y="216" font-size="11" fill="#A78BFA">Python</text>
+<rect x="221.3" y="200" width="43" height="24" rx="12" fill="#111A2E" stroke="#1E2A44" /><text class="m" x="232" y="216" font-size="11" fill="#34D399">RFM</text>
+<text class="m" x="422" y="64" text-anchor="end" font-size="9.5" fill="#34D399"><tspan class="blink">●</tspan> LIVE DASHBOARD</text>
+</svg>
